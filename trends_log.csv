@@ -18,3 +18,6 @@ date,company,signal_type,description
 2026-12-08 04:11,unspecified,layoff,"Companies are conducting layoffs where AI is taking over jobs, subject to state disclosure requirements."
 2026-12-08 04:11,unspecified,hiring,Job postings are actively seeking software engineers to manage and shepherd AI agents.
 2026-12-08 04:11,unspecified,hiring,Companies are actively seeking to hire software engineers.
+2026-12-09 01:16,unspecified,layoff,A post reflecting severe struggles with tech unemployment and difficulty finding employment.
+2026-12-09 01:16,unspecified,hiring,An analysis discussing hiring trends and job market conditions in the space industry.
+2026-12-09 01:16,unspecified,hiring,"A project parsing 7,329 Hacker News job postings to analyze tech hiring demand and skill trends."
